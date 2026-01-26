@@ -1,4 +1,4 @@
-# ETH Mining - Admin Panel
+# BTC Mining - Admin Panel
 
 A simple React admin panel for managing ads configuration for the ETH Mining app in Firebase Realtime Database.
 

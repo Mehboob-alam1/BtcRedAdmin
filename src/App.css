@@ -38,13 +38,13 @@ code {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(135deg, #FF9BBF 0%, #FFC857 100%);
+  background: linear-gradient(135deg, #3B82F6 0%, #60A5FA 100%);
   border-radius: 5px;
   border: 2px solid rgba(21, 24, 33, 0.5);
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(135deg, #FF6BA3 0%, #FFB74D 100%);
+  background: linear-gradient(135deg, #2563EB 0%, #FFB74D 100%);
 }
 
 /* Smooth animations */

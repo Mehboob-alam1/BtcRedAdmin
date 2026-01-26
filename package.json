@@ -1,7 +1,7 @@
 {
-  "name": "usdt-admin-panel",
+  "name": "btc-mining-admin-panel",
   "version": "1.0.0",
-  "description": "Admin panel for managing ads configuration",
+  "description": "BTC Mining Admin Panel",
   "private": true,
   "dependencies": {
     "react": "^18.2.0",
@@ -38,4 +38,3 @@
     ]
   }
 }
-

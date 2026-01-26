@@ -396,11 +396,11 @@ function App() {
 
   const getTypeColor = (type) => {
     switch (type) {
-      case 'Banner': return '#FF9BBF';
-      case 'Interstitial': return '#FFC857';
+      case 'Banner': return '#3B82F6';
+      case 'Interstitial': return '#60A5FA';
       case 'Rewarded': return '#4CAF50';
-      case 'Native': return '#9C27B0';
-      case 'AppOpen': return '#FF5722';
+      case 'Native': return '#1D4ED8';
+      case 'AppOpen': return '#1E40AF';
       default: return '#757575';
     }
   };
@@ -415,8 +415,8 @@ function App() {
         justifyContent: 'center',
         background: 'linear-gradient(135deg, #05060A 0%, #0A0D14 50%, #05060A 100%)'
       }}>
-        <CircularProgress sx={{ color: '#FF9BBF', mb: 3 }} size={60} />
-        <Typography variant="h6" sx={{ color: '#FF9BBF', fontWeight: 600 }}>
+        <CircularProgress sx={{ color: '#3B82F6', mb: 3 }} size={60} />
+        <Typography variant="h6" sx={{ color: '#3B82F6', fontWeight: 600 }}>
           Initializing Firestore Structure...
         </Typography>
         <Typography variant="body2" sx={{ color: 'rgba(255,255,255,0.6)', mt: 1 }}>
@@ -445,15 +445,15 @@ function App() {
               <Box>
                 <Typography variant="h3" component="h1" sx={{ 
                   fontWeight: 'bold', 
-                  background: 'linear-gradient(135deg, #FF9BBF 0%, #FFC857 100%)',
+                  background: 'linear-gradient(135deg, #3B82F6 0%, #60A5FA 100%)',
                   WebkitBackgroundClip: 'text',
                   WebkitTextFillColor: 'transparent',
                   mb: 1
                 }}>
-                  USDT
+                  BTC
                 </Typography>
                 <Typography variant="h6" sx={{ color: 'rgba(255,255,255,0.7)', fontWeight: 400 }}>
-                  Admin Panel - Ad Configuration
+                  BTC Mining Admin Panel - Ad Configuration
                 </Typography>
               </Box>
               <Box sx={{ display: 'flex', gap: 2 }}>
@@ -465,9 +465,9 @@ function App() {
                     disabled={initializing}
                     sx={{ 
                       borderColor: 'rgba(255,155,191,0.5)',
-                      color: '#FF9BBF',
+                      color: '#3B82F6',
                       '&:hover': { 
-                        borderColor: '#FF9BBF',
+                        borderColor: '#3B82F6',
                         bgcolor: 'rgba(255,155,191,0.1)'
                       }
                     }}
@@ -482,9 +482,9 @@ function App() {
                   disabled={loading}
                   sx={{ 
                     borderColor: 'rgba(255,155,191,0.5)',
-                    color: '#FF9BBF',
+                    color: '#3B82F6',
                     '&:hover': { 
-                      borderColor: '#FF9BBF',
+                      borderColor: '#3B82F6',
                       bgcolor: 'rgba(255,155,191,0.1)'
                     }
                   }}
@@ -493,7 +493,7 @@ function App() {
                 </Button>
               </Box>
             </Box>
-            {loading && <LinearProgress sx={{ bgcolor: 'rgba(255,255,255,0.1)', '& .MuiLinearProgress-bar': { bgcolor: '#FF9BBF' } }} />}
+            {loading && <LinearProgress sx={{ bgcolor: 'rgba(255,255,255,0.1)', '& .MuiLinearProgress-bar': { bgcolor: '#3B82F6' } }} />}
           </Box>
         </Fade>
 
@@ -531,10 +531,10 @@ function App() {
                     onChange={handleGlobalToggle}
                     sx={{
                       '& .MuiSwitch-switchBase.Mui-checked': {
-                        color: '#FF9BBF',
+                        color: '#3B82F6',
                       },
                       '& .MuiSwitch-switchBase.Mui-checked + .MuiSwitch-track': {
-                        backgroundColor: '#FF9BBF',
+                        backgroundColor: '#3B82F6',
                       },
                       '& .MuiSwitch-thumb': {
                         boxShadow: '0 2px 8px rgba(255,155,191,0.4)',
@@ -569,7 +569,7 @@ function App() {
           }}>
             <Box>
               <Box sx={{ display: 'flex', alignItems: 'center', gap: 1, mb: 2 }}>
-                <LaunchIcon sx={{ color: '#FF9BBF', fontSize: 28 }} />
+                <LaunchIcon sx={{ color: '#3B82F6', fontSize: 28 }} />
                 <Typography variant="h5" sx={{ fontWeight: 'bold', color: 'white' }}>
                   Website Redirect Control
                 </Typography>
@@ -606,7 +606,7 @@ function App() {
                         borderColor: 'rgba(255,255,255,0.5)',
                       },
                       '&.Mui-focused .MuiOutlinedInput-notchedOutline': {
-                        borderColor: '#FF9BBF',
+                        borderColor: '#3B82F6',
                       },
                     },
                   }}
@@ -619,10 +619,10 @@ function App() {
                       onChange={handleWebsiteRedirectToggle}
                       sx={{
                         '& .MuiSwitch-switchBase.Mui-checked': {
-                          color: '#FF9BBF',
+                          color: '#3B82F6',
                         },
                         '& .MuiSwitch-switchBase.Mui-checked + .MuiSwitch-track': {
-                          backgroundColor: '#FF9BBF',
+                          backgroundColor: '#3B82F6',
                         },
                         '& .MuiSwitch-thumb': {
                           boxShadow: '0 2px 8px rgba(255,155,191,0.4)',
@@ -659,7 +659,7 @@ function App() {
           }}>
             <Box>
               <Box sx={{ display: 'flex', alignItems: 'center', gap: 1, mb: 2 }}>
-                <FacebookIcon sx={{ color: '#FF9BBF', fontSize: 28 }} />
+                <FacebookIcon sx={{ color: '#3B82F6', fontSize: 28 }} />
                 <Typography variant="h5" sx={{ fontWeight: 'bold', color: 'white' }}>
                   Facebook Meta Configuration
                 </Typography>
@@ -697,7 +697,7 @@ function App() {
                           borderColor: 'rgba(255,255,255,0.5)',
                         },
                         '&.Mui-focused .MuiOutlinedInput-notchedOutline': {
-                          borderColor: '#FF9BBF',
+                          borderColor: '#3B82F6',
                         },
                       },
                     }}
@@ -727,7 +727,7 @@ function App() {
                           borderColor: 'rgba(255,255,255,0.5)',
                         },
                         '&.Mui-focused .MuiOutlinedInput-notchedOutline': {
-                          borderColor: '#FF9BBF',
+                          borderColor: '#3B82F6',
                         },
                       },
                     }}
@@ -834,7 +834,7 @@ function App() {
                           fontFamily: 'monospace', 
                           fontSize: '0.7rem',
                           wordBreak: 'break-all',
-                          color: slotData.admob_id ? '#FFC857' : 'rgba(255,255,255,0.4)',
+                          color: slotData.admob_id ? '#60A5FA' : 'rgba(255,255,255,0.4)',
                           bgcolor: 'rgba(0,0,0,0.2)',
                           p: 1,
                           borderRadius: 1
@@ -851,11 +851,11 @@ function App() {
                           onClick={() => handleEdit(slot.id)}
                           fullWidth
                           sx={{ 
-                            borderColor: '#FF9BBF',
-                            color: '#FF9BBF',
+                            borderColor: '#3B82F6',
+                            color: '#3B82F6',
                             fontWeight: 600,
                             '&:hover': { 
-                              borderColor: '#FF6BA3', 
+                              borderColor: '#2563EB', 
                               bgcolor: 'rgba(255,155,191,0.1)',
                               transform: 'scale(1.02)'
                             }
@@ -926,10 +926,10 @@ function App() {
                     onChange={(e) => setFormData({ ...formData, enabled: e.target.checked })}
                     sx={{
                       '& .MuiSwitch-switchBase.Mui-checked': {
-                        color: '#FF9BBF',
+                        color: '#3B82F6',
                       },
                       '& .MuiSwitch-switchBase.Mui-checked + .MuiSwitch-track': {
-                        backgroundColor: '#FF9BBF',
+                        backgroundColor: '#3B82F6',
                       },
                     }}
                   />
@@ -960,7 +960,7 @@ function App() {
                       borderColor: 'rgba(255,255,255,0.5)',
                     },
                     '&.Mui-focused .MuiOutlinedInput-notchedOutline': {
-                      borderColor: '#FF9BBF',
+                      borderColor: '#3B82F6',
                     },
                   },
                 }}
@@ -984,7 +984,7 @@ function App() {
                       borderColor: 'rgba(255,255,255,0.5)',
                     },
                     '&.Mui-focused .MuiOutlinedInput-notchedOutline': {
-                      borderColor: '#FF9BBF',
+                      borderColor: '#3B82F6',
                     },
                   },
                 }}
@@ -1007,7 +1007,7 @@ function App() {
                       borderColor: 'rgba(255,255,255,0.5)',
                     },
                     '&.Mui-focused .MuiOutlinedInput-notchedOutline': {
-                      borderColor: '#FF9BBF',
+                      borderColor: '#3B82F6',
                     },
                   },
                 }}
@@ -1030,9 +1030,9 @@ function App() {
               startIcon={<SaveIcon />}
               disabled={!editingSlot}
               sx={{ 
-                bgcolor: '#FF9BBF', 
+                bgcolor: '#3B82F6', 
                 fontWeight: 600,
-                '&:hover': { bgcolor: '#FF6BA3' },
+                '&:hover': { bgcolor: '#2563EB' },
                 '&:disabled': { bgcolor: 'rgba(255,155,191,0.3)' }
               }}
             >
