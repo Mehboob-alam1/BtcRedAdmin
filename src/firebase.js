@@ -11,15 +11,16 @@ import { initializeApp } from 'firebase/app';
 // See FIREBASE_SETUP_INSTRUCTIONS.md for detailed steps
 
 const firebaseConfig = {
-  apiKey: "AIzaSyC12UUKS27wspZ-B_AqgauOVQos3GZbGaU",
-  authDomain: "btcmine-5326c.firebaseapp.com",
-  databaseURL: "https://btcmine-5326c-default-rtdb.firebaseio.com",
-  projectId: "btcmine-5326c",
-  storageBucket: "btcmine-5326c.firebasestorage.app",
-  messagingSenderId: "29015130666",
-  appId: "1:29015130666:web:a2052d591a23e1b52e3953",
-  measurementId: "G-ZX71D9YGQT"
+  apiKey: "AIzaSyARYqii_JfF0lup-ghoi2c7aDldMI8jY6U",
+  authDomain: "btcred-6dc7d.firebaseapp.com",
+  databaseURL: "https://btcred-6dc7d-default-rtdb.firebaseio.com",
+  projectId: "btcred-6dc7d",
+  storageBucket: "btcred-6dc7d.firebasestorage.app",
+  messagingSenderId: "132928785188",
+  appId: "1:132928785188:web:01c490eb827bfa0d43c1b1",
+  measurementId: "G-NFV0VWJ1W5"
 };
+
 
 // Validate that config is not using placeholders
 const hasPlaceholders = 
